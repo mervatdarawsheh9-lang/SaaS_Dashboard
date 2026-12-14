@@ -1,0 +1,51 @@
+/** Dates of birth, kept separate from the directory record for privacy. */
+export const birthDates: Record<string, string> = {
+  'e-1001': '1988-09-04',
+  'e-1002': '1991-03-22',
+  'e-1003': '1993-09-02',
+  'e-1004': '1995-11-18',
+  'e-1005': '1987-06-30',
+  'e-1006': '1984-01-11',
+  'e-1007': '1986-12-05',
+  'e-1008': '1996-09-14',
+  'e-1009': '1992-04-27',
+  'e-1010': '1994-10-02',
+  'e-1011': '1990-08-31',
+  'e-1012': '1982-05-19',
+  'e-1013': '1989-09-09',
+  'e-1014': '1993-02-08',
+  'e-1015': '2002-09-21',
+  'e-1016': '1990-07-03',
+  'e-1017': '1990-09-06',
+  'e-1018': '1995-12-01',
+  'e-1019': '1997-06-16',
+  'e-1020': '1994-03-29',
+  'e-1021': '1992-11-07',
+  'e-1022': '1999-09-12'
+};
+
+/** Optional employee-supplied pronouns and languages, shown on the 360° profile. */
+export const personalExtras: Record<string, {pronouns: string;languages: string[];}> = {
+  'e-1001': { pronouns: 'she/her', languages: ['English', 'Twi'] },
+  'e-1002': { pronouns: 'he/him', languages: ['English', 'German', 'Swedish'] },
+  'e-1003': { pronouns: 'she/her', languages: ['English', 'Tamil', 'Arabic'] },
+  'e-1004': { pronouns: 'he/him', languages: ['Portuguese', 'English'] },
+  'e-1005': { pronouns: 'she/her', languages: ['German', 'English', 'Arabic'] },
+  'e-1006': { pronouns: 'he/him', languages: ['English', 'Yoruba'] },
+  'e-1007': { pronouns: 'she/her', languages: ['Swedish', 'English'] },
+  'e-1008': { pronouns: 'he/him', languages: ['English', 'Hindi', 'Arabic'] },
+  'e-1009': { pronouns: 'she/her', languages: ['Arabic', 'English', 'French'] },
+  'e-1010': { pronouns: 'he/him', languages: ['Czech', 'English'] },
+  'e-1011': { pronouns: 'she/her', languages: ['Polish', 'English'] },
+  'e-1012': { pronouns: 'he/him', languages: ['French', 'English', 'Arabic'] },
+  'e-1013': { pronouns: 'she/her', languages: ['Portuguese', 'English', 'Arabic'] },
+  'e-1014': { pronouns: 'he/him', languages: ['Japanese', 'English'] },
+  'e-1015': { pronouns: 'she/her', languages: ['Arabic', 'French', 'English'] },
+  'e-1016': { pronouns: 'he/him', languages: ['Danish', 'English'] },
+  'e-1017': { pronouns: 'he/him', languages: ['Arabic', 'English', 'Kurdish'] },
+  'e-1018': { pronouns: 'she/her', languages: ['Arabic', 'English'] },
+  'e-1019': { pronouns: 'he/him', languages: ['Arabic', 'English'] },
+  'e-1020': { pronouns: 'she/her', languages: ['Arabic', 'English', 'Turkish'] },
+  'e-1021': { pronouns: 'he/him', languages: ['Arabic', 'English'] },
+  'e-1022': { pronouns: 'she/her', languages: ['Arabic', 'English'] }
+};
